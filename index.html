@@ -134,7 +134,7 @@
             <div class="mb-4 p-4 bg-slate-950/40 border border-slate-800/60 rounded-xl space-y-3">
                 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex justify-between items-center">
                     <span>Allowed Emails</span>
-                    <span class="text-[10px] text-indigo-400 normal-case">(Separated [,] by Comma)</span>
+                    <span class="text-[10px] text-indigo-400 normal-case">Separated [,] by Comma</span>
                 </h4>
                 <textarea 
                     id="allowedEmailsInput" 
@@ -277,7 +277,7 @@
             }
         }
 
-        // የተፈቀዱ ኢሜይሎችን ሴቭ ለማድረግ
+       
         function saveAllowedEmails() {
             const input = document.getElementById('allowedEmailsInput');
             const rawEmails = input.value.trim();
