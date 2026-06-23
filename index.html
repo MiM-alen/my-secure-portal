@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>የሰነድ መዳረሻ ፖርታል | Email Access Portal</title>
-    <!-- Tailwind CSS ለዘመናዊ ዲዛይን -->
+    <title> Email Access Portal</title>
+
+    
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome ለአዶዎች -->
+
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;600;700&display=swap');
@@ -17,14 +19,16 @@
 </head>
 <body class="bg-gradient-to-tr from-slate-950 via-slate-900 to-indigo-950 min-h-screen flex flex-col justify-between text-slate-100 selection:bg-indigo-500 selection:text-white">
 
-    <!-- ዋናው ክፍል -->
+    
     <div class="flex-grow flex items-center justify-center p-4">
         <div class="bg-slate-900/90 backdrop-blur-lg border border-slate-800 p-8 rounded-3xl shadow-2xl max-w-md w-full relative overflow-hidden">
-            <!-- የጌጣጌጥ የጀርባ ብርሃን -->
+
+            
             <div class="absolute -top-24 -left-24 w-48 h-48 bg-indigo-600/20 rounded-full blur-3xl"></div>
             <div class="absolute -bottom-24 -right-24 w-48 h-48 bg-emerald-600/10 rounded-full blur-3xl"></div>
 
-            <!-- የራስጌ ክፍል -->
+
+            
             <div class="text-center mb-8 relative z-10">
                 <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-tr from-indigo-500/10 to-indigo-500/30 text-indigo-400 rounded-2xl mb-5 border border-indigo-500/30 shadow-inner">
                     <i class="fa-solid fa-envelope-shield text-3xl"></i>
@@ -32,13 +36,14 @@
                 <h1 class="text-2xl font-bold tracking-wide bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">የሰነድ መዳረሻ ፖርታል</h1>
                 <p class="text-[10px] text-slate-500 uppercase tracking-widest mt-1">Secure Email Access</p>
                 <div class="h-[1px] w-12 bg-indigo-500/50 mx-auto mt-4"></div>
-                <p class="text-sm text-slate-400 mt-4 px-2 leading-relaxed">የተጋራውን የዋን ድራይቭ ፋይል ለማግኘት እባክዎ የተፈቀደለትን የኢሜይል አድራሻዎን ከታች ያስገቡ።</p>
+                <p class="text-sm text-slate-400 mt-4 px-2 leading-relaxed">Please type your authorized email address below to access the shared onedrive file.</p>
             </div>
 
-            <!-- የኢሜይል ማስገቢያ ፎርም -->
+
+            
             <form id="accessForm" onsubmit="handleAccess(event)" class="space-y-6 relative z-10">
                 <div class="space-y-2">
-                    <label for="emailInput" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider">የኢሜይል አድራሻ (Email Address)</label>
+                    <label for="emailInput" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider">Email Address</label>
                     <div class="relative">
                         <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-500">
                             <i class="fa-solid fa-envelope text-sm"></i>
@@ -57,18 +62,18 @@
                     type="submit" 
                     class="w-full py-4 px-4 bg-gradient-to-r from-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 active:scale-[0.98] text-white font-semibold rounded-xl shadow-lg shadow-indigo-500/20 transition duration-150 flex items-center justify-center gap-2 group"
                 >
-                    <span>ሰነዱን ክፈት (Access Document)</span>
+                    <span>Access Document</span>
                     <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
                 </button>
             </form>
 
-            <!-- የመግቢያ ስኬት ማሳያ (በነባሪ የተደበቀ) -->
+          
             <div id="successScreen" class="hidden text-center py-6 relative z-10">
                 <div class="inline-flex items-center justify-center w-20 h-20 bg-emerald-500/10 text-emerald-400 rounded-full mb-6 border border-emerald-500/20 animate-pulse">
                     <i class="fa-solid fa-circle-check text-4xl"></i>
                 </div>
-                <h2 class="text-xl font-bold text-emerald-400">ማረጋገጫው ተሳክቷል!</h2>
-                <p class="text-sm text-slate-400 mt-2">ወደ ዋን ድራይቭ (OneDrive) ፋይል በመውሰድ ላይ ነን...</p>
+                <h2 class="text-xl font-bold text-emerald-400">Verification successful.!</h2>
+                <p class="text-sm text-slate-400 mt-2">We are moving a file to OneDrive....</p>
                 
                 <div class="mt-8 flex justify-center">
                     <div class="relative w-10 h-10">
@@ -80,33 +85,36 @@
         </div>
     </div>
 
-    <!-- የግርጌ ክፍል እና የአስተዳዳሪ መግቢያ -->
+
+    
     <footer class="p-4 text-center text-xs text-slate-600 border-t border-slate-950/50 bg-slate-950/20 backdrop-blur-sm relative z-10">
         <div class="max-w-md mx-auto flex justify-between items-center px-4">
-            <span>© 2026 ደህንነቱ የተጠበቀ ፋይል ማጋሪያ</span>
+            <span>© 2026 Secure file sharing</span>
             <button onclick="toggleAdminPanel()" class="text-slate-500 hover:text-indigo-400 transition flex items-center gap-1.5 py-1 px-2 rounded hover:bg-slate-900/50">
                 <i class="fa-solid fa-shield-halved"></i>
-                <span>የአስተዳዳሪ ክፍል</span>
+                <span>Admin Pool</span>
             </button>
         </div>
     </footer>
 
-    <!-- የአስተዳዳሪ ክፍል (Admin Panel) -->
+
+    
     <div id="adminPanel" class="hidden fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
         <div class="bg-slate-900 border border-slate-800/80 p-6 rounded-2xl max-w-lg w-full shadow-2xl relative">
             <div class="flex justify-between items-center mb-6 pb-3 border-b border-slate-800">
                 <h3 class="text-lg font-bold text-indigo-400 flex items-center gap-2">
                     <i class="fa-solid fa-users-gear"></i>
-                    <span>የቁጥጥር ማዕከል (Admin Control)</span>
+                    <span>Admin Control</span>
                 </h3>
                 <button onclick="toggleAdminPanel()" class="text-slate-400 hover:text-rose-400 transition text-xl w-8 h-8 rounded-full hover:bg-slate-800 flex items-center justify-center">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
             
-            <!-- የሊንክ ማስተካከያ ፎርም -->
+
+            
             <div class="mb-4 p-4 bg-slate-950/40 border border-slate-800/60 rounded-xl space-y-3">
-                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider">የዋን ድራይቭ ፋይል ሊንክ (Target OneDrive URL)</h4>
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Target OneDrive URL</h4>
                 <div class="flex gap-2">
                     <input 
                         type="url" 
@@ -115,16 +123,18 @@
                         class="flex-grow px-3 py-2 text-xs bg-slate-900 border border-slate-800 rounded-lg text-slate-200 placeholder-slate-700 focus:outline-none focus:border-indigo-500 transition"
                     >
                     <button onclick="saveTargetUrl()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-lg transition active:scale-95">
-                        ሊንኩን መዝግብ
+                        Register the Link
                     </button>
                 </div>
             </div>
 
-            <!-- የተፈቀዱ ኢሜይሎች ዝርዝር (Email Whitelisting) -->
+
+
+            
             <div class="mb-4 p-4 bg-slate-950/40 border border-slate-800/60 rounded-xl space-y-3">
                 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider flex justify-between items-center">
-                    <span>የተፈቀዱ ኢሜይሎች ዝርዝር (Allowed Emails)</span>
-                    <span class="text-[10px] text-indigo-400 normal-case">(በኮማ [,] ይለዩ)</span>
+                    <span>Allowed Emails</span>
+                    <span class="text-[10px] text-indigo-400 normal-case">(Separated [,] by Comma)</span>
                 </h4>
                 <textarea 
                     id="allowedEmailsInput" 
@@ -133,25 +143,27 @@
                     class="w-full px-3 py-2 text-xs bg-slate-900 border border-slate-800 rounded-lg text-slate-200 placeholder-slate-700 focus:outline-none focus:border-indigo-500 transition resize-none"
                 ></textarea>
                 <div class="flex justify-between items-center">
-                    <p class="text-[9px] text-slate-500">ባዶ ከሆነ ማንኛውም ኢሜይል ያስገባል። ካልሆነ ግን ዝርዝሩ ውስጥ ያሉ ብቻ ይገባሉ።</p>
+                    <p class="text-[9px] text-slate-500">If empty, any email will be included. Otherwise, only those in the list will be included.</p>
                     <button onclick="saveAllowedEmails()" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-semibold rounded-lg transition active:scale-95">
-                        ዝርዝሩን መዝግብ
+                        Register the Lists
                     </button>
                 </div>
             </div>
 
-            <!-- የገቡ ሰዎች ዝርዝር -->
-            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">የገቡ ሰዎች ዝርዝር (Access Logs)</h4>
+           
+            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Access Logs</h4>
             <div class="max-h-36 overflow-y-auto space-y-2 pr-1 border border-slate-800/40 rounded-xl p-2 bg-slate-950/20" id="logList">
-                <!-- ዝርዝሩ እዚህ በጃቫስክሪፕት ይገባል -->
+
+
+                
             </div>
 
             <div class="mt-4 pt-4 border-t border-slate-800/60 flex justify-between gap-3">
                 <button onclick="openConfirmModal()" class="px-4 py-2 bg-rose-500/10 hover:bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-lg transition active:scale-95">
-                    መዝገቡን አጽዳ (Clear Logs)
+                  Clear Logs
                 </button>
                 <button onclick="toggleAdminPanel()" class="px-4 py-2 bg-slate-850 hover:bg-slate-800 text-slate-300 text-xs font-semibold rounded-lg transition">
-                    ዝጋ
+                   Exit
                 </button>
             </div>
         </div>
@@ -163,8 +175,8 @@
             <div class="inline-flex items-center justify-center w-12 h-12 bg-rose-500/10 text-rose-400 rounded-full mb-4">
                 <i class="fa-solid fa-triangle-exclamation text-xl"></i>
             </div>
-            <h3 class="text-lg font-bold text-slate-100">እርግጠኛ ነዎት?</h3>
-            <p class="text-sm text-slate-400 mt-2">ይህንን ካደረጉ እስካሁን የተመዘገቡ የተጠቃሚ ኢሜይሎች በሙሉ እስከመጨረሻው ይጠፋሉ።</p>
+            <h3 class="text-lg font-bold text-slate-100">Are you Sure?</h3>
+            <p class="text-sm text-slate-400 mt-2">If you do this, all previously registered user emails will be permanently deleted.</p>
             <div class="mt-6 flex justify-center gap-3">
                 <button onclick="clearLogs()" class="px-4 py-2 bg-rose-600 hover:bg-rose-500 text-white text-xs font-semibold rounded-lg transition active:scale-95">
                     አጥፋ
@@ -176,29 +188,29 @@
         </div>
     </div>
 
-    <!-- ፈጣን መልዕክት ማሳያ (Toast Notification) -->
+  
     <div id="toast" class="fixed top-4 right-4 bg-slate-900 border border-slate-800 text-slate-100 px-4 py-3 rounded-xl shadow-2xl transform translate-y-[-150%] transition-transform duration-300 z-50 flex items-center gap-2">
         <span id="toastIcon" class="text-indigo-400"><i class="fa-solid fa-circle-info"></i></span>
-        <span id="toastMessage" class="text-xs font-medium">መልዕክት...</span>
+        <span id="toastMessage" class="text-xs font-medium">Message...</span>
     </div>
 
     <script>
-        // ነባሪ የዋን ድራይቭ መድረሻ ሊንክ
+    
         const DEFAULT_LINK = "https://onedrive.live.com/edit.aspx?resid=PLACEHOLDER_LINK_HERE";
 
-        // የዋን ድራይቭ ሊንክን ማምጫ ተግባር
+      
         function getTargetUrl() {
             return localStorage.getItem('onedrive_target_url') || DEFAULT_LINK;
         }
 
-        // የተፈቀዱ ኢሜይሎችን የማምጫ ተግባር
+    
         function getAllowedEmails() {
             const rawEmails = localStorage.getItem('allowed_emails') || "";
             if (!rawEmails.trim()) return [];
             return rawEmails.split(',').map(email => email.trim().toLowerCase()).filter(email => email.length > 0);
         }
 
-        // ፎርሙ ሲሞላ የሚሰራው
+  
         function handleAccess(event) {
             event.preventDefault();
             const emailInput = document.getElementById('emailInput');
@@ -206,9 +218,9 @@
 
             const allowedEmailsList = getAllowedEmails();
 
-            // የተፈቀዱ ኢሜይሎች ዝርዝር ከተቀመጠ እና ያስገቡት ኢሜይል በዝርዝሩ ውስጥ ከሌለ ከልክል
+           
             if (allowedEmailsList.length > 0 && !allowedEmailsList.includes(email)) {
-                showToast("ይቅርታ፣ የእርስዎ ኢሜይል በተፈቀደላቸው ዝርዝር ውስጥ የለም!", "fa-circle-xmark", "text-rose-400");
+                showToast("Sorry, your email is not on the whitelist!", "fa-circle-xmark", "text-rose-400");
                 emailInput.classList.add('border-rose-500', 'focus:ring-rose-500/50', 'focus:border-rose-500');
                 setTimeout(() => {
                     emailInput.classList.remove('border-rose-500', 'focus:ring-rose-500/50', 'focus:border-rose-500');
@@ -217,21 +229,22 @@
             }
 
             if (email) {
-                // መረጃውን መዝግብ
+
+                
                 saveLog(email);
 
-                // ፎርሙን ደብቀህ የስኬት መልዕክት አሳይ
+                
                 document.getElementById('accessForm').classList.add('hidden');
                 document.getElementById('successScreen').classList.remove('hidden');
 
-                // ከ 2.5 ሰከንድ በኋላ ወደ ዋን ድራይቭ ሊንክ ይውሰደው
+             
                 setTimeout(() => {
                     window.location.href = getTargetUrl();
                 }, 2500);
             }
         }
 
-        // የተጠቃሚውን ኢሜይል እና ሰዓት በአሳሹ ላይ መመዝገብ
+       
         function saveLog(email) {
             let logs = JSON.parse(localStorage.getItem('onedrive_access_logs')) || [];
             const timestamp = new Date().toLocaleString('am-ET', { timeZone: 'Africa/Addis_Ababa' });
@@ -239,28 +252,28 @@
             localStorage.setItem('onedrive_access_logs', JSON.stringify(logs));
         }
 
-        // የአስተዳዳሪ ክፍሉን ማሳያ/መደበቂያ
+     
         function toggleAdminPanel() {
             const adminPanel = document.getElementById('adminPanel');
             adminPanel.classList.toggle('hidden');
             if (!adminPanel.classList.contains('hidden')) {
-                // የአሁኑን ሊንክ በሳጥኑ ውስጥ አሳይ
+              
                 document.getElementById('targetUrlInput').value = getTargetUrl();
-                // የተፈቀዱ ኢሜይሎችን አሳይ
+              
                 document.getElementById('allowedEmailsInput').value = localStorage.getItem('allowed_emails') || "";
                 displayLogs();
             }
         }
 
-        // አዲስ የዋን ድራይቭ ሊንክ ሴቭ ለማድረግ
+     
         function saveTargetUrl() {
             const input = document.getElementById('targetUrlInput');
             const newUrl = input.value.trim();
             if (newUrl) {
                 localStorage.setItem('onedrive_target_url', newUrl);
-                showToast("የዋን ድራይቭ ሊንኩ በተሳካ ሁኔታ ተቀይሯል!", "fa-circle-check", "text-emerald-400");
+                showToast("The One Drive link has been successfully changed.!", "fa-circle-check", "text-emerald-400");
             } else {
-                showToast("እባክዎ ትክክለኛ ሊንክ ያስገቡ!", "fa-circle-exclamation", "text-rose-400");
+                showToast("Please enter a valid link!", "fa-circle-exclamation", "text-rose-400");
             }
         }
 
@@ -269,16 +282,16 @@
             const input = document.getElementById('allowedEmailsInput');
             const rawEmails = input.value.trim();
             localStorage.setItem('allowed_emails', rawEmails);
-            showToast("የተፈቀዱ ኢሜይሎች ዝርዝር ተቀምጧል!", "fa-circle-check", "text-emerald-400");
+            showToast("A list of allowed emails has been saved.!", "fa-circle-check", "text-emerald-400");
         }
 
-        // የተመዘገቡ ኢሜይሎችን ማሳያ
+
         function displayLogs() {
             const logList = document.getElementById('logList');
             const logs = JSON.parse(localStorage.getItem('onedrive_access_logs')) || [];
 
             if (logs.length === 0) {
-                logList.innerHTML = `<p class="text-xs text-slate-500 text-center py-6">እስካሁን የገባ ሰው የለም።</p>`;
+                logList.innerHTML = `<p class="text-xs text-slate-500 text-center py-6">No one has entered yet.</p>`;
                 return;
             }
 
@@ -290,25 +303,29 @@
             `).join('');
         }
 
-        // ማረጋገጫ ሞዳል ለመክፈት
+
+        
         function openConfirmModal() {
             document.getElementById('confirmModal').classList.remove('hidden');
         }
 
-        // ማረጋገጫ ሞዳል ለመዝጋት
+
+        
         function closeConfirmModal() {
             document.getElementById('confirmModal').classList.add('hidden');
         }
 
-        // ሁሉንም መዝገብ ማጥፊያ
+
+        
         function clearLogs() {
             localStorage.removeItem('onedrive_access_logs');
             displayLogs();
             closeConfirmModal();
-            showToast("የተጠቃሚዎች ዝርዝር ሙሉ በሙሉ ተሰርዟል!", "fa-trash-can", "text-rose-400");
+            showToast("The user list has been completely deleted.!", "fa-trash-can", "text-rose-400");
         }
 
-        // ፈጣን መልዕክት ማሳያ (Toast Notification)
+
+        
         function showToast(message, iconClass, iconColorClass) {
             const toast = document.getElementById('toast');
             const toastMessage = document.getElementById('toastMessage');
